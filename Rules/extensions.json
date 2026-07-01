@@ -1,0 +1,48 @@
+{
+    ".zip": "D:\\Downloads\\ZIPs",
+    ".rar": "D:\\Downloads\\ZIPs",
+    ".7z": "D:\\Downloads\\ZIPs",
+    ".tar": "D:\\Downloads\\ZIPs",
+    ".gz": "D:\\Downloads\\ZIPs",
+
+    ".exe": "D:\\Downloads\\Installers",
+    ".msi": "D:\\Downloads\\Installers",
+    ".msix": "D:\\Downloads\\Installers",
+
+    ".iso": "D:\\Downloads\\ISOs",
+    ".img": "D:\\Downloads\\ISOs",
+
+    ".pdf": "D:\\Documents\\PDFs",
+
+    ".docx": "D:\\Documents",
+    ".xlsx": "D:\\Documents",
+    ".pptx": "D:\\Documents",
+
+    ".jpg": "D:\\Media\\Images",
+    ".jpeg": "D:\\Media\\Images",
+    ".png": "D:\\Media\\Images",
+    ".gif": "D:\\Media\\Images",
+    ".webp": "D:\\Media\\Images",
+    ".svg": "D:\\Media\\Images",
+
+    ".mp4": "D:\\Media\\Videos",
+    ".mkv": "D:\\Media\\Videos",
+    ".mov": "D:\\Media\\Videos",
+
+    ".mp3": "D:\\Media\\Music",
+    ".wav": "D:\\Media\\Music",
+    ".flac": "D:\\Media\\Music",
+
+    ".gguf": "D:\\AI\\LLMs",
+    ".safetensors": "D:\\AI\\LLMs",
+    ".ckpt": "D:\\AI\\LLMs",
+    ".onnx": "D:\\AI\\LLMs",
+    ".pt": "D:\\AI\\LLMs",
+    ".pth": "D:\\AI\\LLMs",
+
+    ".csv": "D:\\AI\\Datasets",
+    ".jsonl": "D:\\AI\\Datasets",
+    ".parquet": "D:\\AI\\Datasets",
+    ".h5": "D:\\AI\\Datasets",
+    ".hdf5": "D:\\AI\\Datasets"
+}

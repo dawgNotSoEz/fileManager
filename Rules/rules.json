@@ -1,0 +1,102 @@
+{
+  "exactFilenameRules": [
+    {
+      "Name": "Exact match for secret.txt",
+      "Enabled": true,
+      "Priority": 10,
+      "Pattern": "secret.txt",
+      "Destination": "D:\\Downloads\\Secret",
+      "StopProcessing": true
+    }
+  ],
+  "regexRules": [
+    {
+      "Name": "Match files starting with invoice",
+      "Enabled": true,
+      "Priority": 20,
+      "Pattern": "^invoice_\\d+\\..*$",
+      "Destination": "D:\\Documents\\Invoices",
+      "StopProcessing": true
+    }
+  ],
+  "keywordRules": [
+    {
+      "Name": "Keyword match for stable diffusion",
+      "Enabled": true,
+      "Priority": 30,
+      "Keyword": "stable-diffusion",
+      "Destination": "D:\\AI\\Stable Diffusion",
+      "StopProcessing": true
+    }
+  ],
+  "extensionRules": [
+    { "Name": "ZIP Archive", "Enabled": true, "Priority": 100, "Extension": ".zip", "Destination": "D:\\Downloads\\ZIPs", "StopProcessing": true },
+    { "Name": "RAR Archive", "Enabled": true, "Priority": 100, "Extension": ".rar", "Destination": "D:\\Downloads\\ZIPs", "StopProcessing": true },
+    { "Name": "7Z Archive", "Enabled": true, "Priority": 100, "Extension": ".7z", "Destination": "D:\\Downloads\\ZIPs", "StopProcessing": true },
+    { "Name": "TAR Archive", "Enabled": true, "Priority": 100, "Extension": ".tar", "Destination": "D:\\Downloads\\ZIPs", "StopProcessing": true },
+    { "Name": "GZ Archive", "Enabled": true, "Priority": 100, "Extension": ".gz", "Destination": "D:\\Downloads\\ZIPs", "StopProcessing": true },
+    { "Name": "EXE Installer", "Enabled": true, "Priority": 100, "Extension": ".exe", "Destination": "D:\\Downloads\\Installers", "StopProcessing": true },
+    { "Name": "MSI Installer", "Enabled": true, "Priority": 100, "Extension": ".msi", "Destination": "D:\\Downloads\\Installers", "StopProcessing": true },
+    { "Name": "MSIX Installer", "Enabled": true, "Priority": 100, "Extension": ".msix", "Destination": "D:\\Downloads\\Installers", "StopProcessing": true },
+    { "Name": "ISO Disk Image", "Enabled": true, "Priority": 100, "Extension": ".iso", "Destination": "D:\\Downloads\\ISOs", "StopProcessing": true },
+    { "Name": "IMG Disk Image", "Enabled": true, "Priority": 100, "Extension": ".img", "Destination": "D:\\Downloads\\ISOs", "StopProcessing": true },
+    { "Name": "PDF Document", "Enabled": true, "Priority": 100, "Extension": ".pdf", "Destination": "D:\\Documents\\PDFs", "StopProcessing": true },
+    { "Name": "Word Document", "Enabled": true, "Priority": 100, "Extension": ".docx", "Destination": "D:\\Documents", "StopProcessing": true },
+    { "Name": "Excel Spreadsheet", "Enabled": true, "Priority": 100, "Extension": ".xlsx", "Destination": "D:\\Documents", "StopProcessing": true },
+    { "Name": "PowerPoint Presentation", "Enabled": true, "Priority": 100, "Extension": ".pptx", "Destination": "D:\\Documents", "StopProcessing": true },
+    { "Name": "JPEG Image", "Enabled": true, "Priority": 100, "Extension": ".jpeg", "Destination": "D:\\Media\\Images", "StopProcessing": true },
+    { "Name": "JPG Image", "Enabled": true, "Priority": 100, "Extension": ".jpg", "Destination": "D:\\Media\\Images", "StopProcessing": true },
+    { "Name": "PNG Image", "Enabled": true, "Priority": 100, "Extension": ".png", "Destination": "D:\\Media\\Images", "StopProcessing": true },
+    { "Name": "GIF Image", "Enabled": true, "Priority": 100, "Extension": ".gif", "Destination": "D:\\Media\\Images", "StopProcessing": true },
+    { "Name": "WEBP Image", "Enabled": true, "Priority": 100, "Extension": ".webp", "Destination": "D:\\Media\\Images", "StopProcessing": true },
+    { "Name": "SVG Image", "Enabled": true, "Priority": 100, "Extension": ".svg", "Destination": "D:\\Media\\Images", "StopProcessing": true },
+    { "Name": "MP4 Video", "Enabled": true, "Priority": 100, "Extension": ".mp4", "Destination": "D:\\Media\\Videos", "StopProcessing": true },
+    { "Name": "MKV Video", "Enabled": true, "Priority": 100, "Extension": ".mkv", "Destination": "D:\\Media\\Videos", "StopProcessing": true },
+    { "Name": "MOV Video", "Enabled": true, "Priority": 100, "Extension": ".mov", "Destination": "D:\\Media\\Videos", "StopProcessing": true },
+    { "Name": "MP3 Audio", "Enabled": true, "Priority": 100, "Extension": ".mp3", "Destination": "D:\\Media\\Music", "StopProcessing": true },
+    { "Name": "WAV Audio", "Enabled": true, "Priority": 100, "Extension": ".wav", "Destination": "D:\\Media\\Music", "StopProcessing": true },
+    { "Name": "FLAC Audio", "Enabled": true, "Priority": 100, "Extension": ".flac", "Destination": "D:\\Media\\Music", "StopProcessing": true },
+    { "Name": "GGUF Model", "Enabled": true, "Priority": 100, "Extension": ".gguf", "Destination": "D:\\AI\\LLMs", "StopProcessing": true },
+    { "Name": "Safetensors Model", "Enabled": true, "Priority": 100, "Extension": ".safetensors", "Destination": "D:\\AI\\LLMs", "StopProcessing": true },
+    { "Name": "CKPT Model", "Enabled": true, "Priority": 100, "Extension": ".ckpt", "Destination": "D:\\AI\\LLMs", "StopProcessing": true },
+    { "Name": "ONNX Model", "Enabled": true, "Priority": 100, "Extension": ".onnx", "Destination": "D:\\AI\\LLMs", "StopProcessing": true },
+    { "Name": "PT Model", "Enabled": true, "Priority": 100, "Extension": ".pt", "Destination": "D:\\AI\\LLMs", "StopProcessing": true },
+    { "Name": "PTH Model", "Enabled": true, "Priority": 100, "Extension": ".pth", "Destination": "D:\\AI\\LLMs", "StopProcessing": true },
+    { "Name": "CSV Dataset", "Enabled": true, "Priority": 100, "Extension": ".csv", "Destination": "D:\\AI\\Datasets", "StopProcessing": true },
+    { "Name": "JSONL Dataset", "Enabled": true, "Priority": 100, "Extension": ".jsonl", "Destination": "D:\\AI\\Datasets", "StopProcessing": true },
+    { "Name": "Parquet Dataset", "Enabled": true, "Priority": 100, "Extension": ".parquet", "Destination": "D:\\AI\\Datasets", "StopProcessing": true },
+    { "Name": "H5 Dataset", "Enabled": true, "Priority": 100, "Extension": ".h5", "Destination": "D:\\AI\\Datasets", "StopProcessing": true },
+    { "Name": "HDF5 Dataset", "Enabled": true, "Priority": 100, "Extension": ".hdf5", "Destination": "D:\\AI\\Datasets", "StopProcessing": true }
+  ],
+  "mimeRules": [
+    {
+      "Name": "Image MIME Wildcard",
+      "Enabled": true,
+      "Priority": 50,
+      "MimeType": "image/*",
+      "Destination": "D:\\Media\\Images",
+      "StopProcessing": true
+    }
+  ],
+  "sizeRules": [
+    {
+      "Name": "Large file download",
+      "Enabled": true,
+      "Priority": 60,
+      "MinSize": 524288000,
+      "MaxSize": null,
+      "Destination": "D:\\Downloads\\LargeFiles",
+      "StopProcessing": true
+    }
+  ],
+  "websiteRules": [
+    {
+      "Name": "GitHub Downloads",
+      "Enabled": true,
+      "Priority": 70,
+      "Domain": "github.com",
+      "Destination": "C:\\Dev\\Playground\\GitHub Downloads",
+      "StopProcessing": true
+    }
+  ]
+}
